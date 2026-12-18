@@ -115,12 +115,12 @@ section{padding:clamp(72px,10vw,120px) 0 0}
 .proj .ribbon{position:absolute;top:14px;left:14px;font-size:.78rem;font-weight:800;padding:5px 12px;border-radius:999px;background:linear-gradient(135deg,#F5B731,#E0790B);color:#1A1205}
 .p-civic{grid-column:span 4}
 .p-comp{grid-column:span 2}
-.p-sayaa,.p-cal{grid-column:span 3}
+.p-sayaa,.p-cal,.p-nir,.p-akh{grid-column:span 3}
 .p-text{grid-column:span 2;background:linear-gradient(160deg,var(--card2),var(--card))}
 .p-text .body{padding:24px}
 .p-civic .pic{aspect-ratio:16/8.4}
 .p-comp .pic{aspect-ratio:16/13.2}
-@media (max-width:900px){.work{grid-template-columns:1fr 1fr}.p-civic,.p-comp,.p-sayaa,.p-cal,.p-text{grid-column:span 2}.p-civic .pic,.p-comp .pic{aspect-ratio:16/10}}
+@media (max-width:900px){.work{grid-template-columns:1fr 1fr}.p-civic,.p-comp,.p-sayaa,.p-cal,.p-nir,.p-akh,.p-text{grid-column:span 2}.p-civic .pic,.p-comp .pic{aspect-ratio:16/10}}
 .more-link{text-align:center;margin-top:28px}
 
 /* process */
@@ -255,7 +255,7 @@ footer a:hover{color:var(--ink)}
 
       <div class="stack-art portrait">
         <img class="me" src="img/vivek-photo.webp" alt="Vivek Kumar" width="860" height="1028">
-        <a class="chip-proj" href="https://civic-sync-lovat.vercel.app"><img src="img/civicsync.jpg" alt="" width="747" height="467"><span><b>CivicSync</b>Hackathon winner, live</span></a>
+        <a class="chip-proj" href="https://civicsync-v4.vercel.app/"><img src="img/civicsync4.jpg" alt="" width="1121" height="701"><span><b>CivicSync V4</b>Hackathon winner, live</span></a>
         <div class="chip-stat"><b>8,000+</b><span>visits on<br>BS Companion</span></div>
         <nav class="socials" aria-label="Profiles">
           <a href="https://github.com/vivek-k1" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
@@ -276,29 +276,49 @@ footer a:hover{color:var(--ink)}
   <section id="work">
     <div class="wrap">
       <div class="head">
-        <p>Recent work</p>
+        <p>Featured work</p>
         <h2>Take a look at what <span class="hl">I've shipped</span></h2>
       </div>
 
       <div class="work">
-        <a class="proj p-civic" href="https://civic-sync-lovat.vercel.app">
+        <a class="proj p-civic" href="https://civicsync-v4.vercel.app/">
           <span class="ribbon">Hackathon winner</span>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-          <div class="pic"><img src="img/civicsync.jpg" alt="" loading="lazy" width="747" height="467"></div>
+          <div class="pic"><img src="img/civicsync4.jpg" alt="CivicSync V4 home page" loading="lazy" width="1121" height="701"></div>
           <div class="body">
-            <h3>CivicSync</h3>
-            <p>Legal research for Indian law: a rights checker, courtroom simulation and multi-persona policy debate. Every citation must resolve against Indian Kanoon or an uploaded document. Won the Anthropic Claude Builder Club Hackathon.</p>
-            <div class="meta"><span>Claude API</span><span>FastAPI</span><span>BM25</span><span>Pydantic</span><span>Next.js</span></div>
+            <h3>CivicSync V4</h3>
+            <p>Legal intelligence for Indian law: adversarial courtroom trials, multi-persona policy deliberation and a rights checker. Every claim is pinned to a live Indian Kanoon record, and a jury node scores each side as the trial runs. Won the Anthropic Claude Builder Club Hackathon.</p>
+            <div class="meta"><span>Claude API</span><span>Next.js</span><span>BM25</span><span>Indian Kanoon</span><span>TypeScript</span></div>
           </div>
         </a>
 
         <a class="proj p-comp" href="https://iitmbsc-student-projects.github.io/the-companion/">
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-          <div class="pic"><img src="img/companion.jpg" alt="" loading="lazy" width="747" height="467"></div>
+          <div class="pic"><img src="img/companion.jpg" alt="BS Companion home page" loading="lazy" width="747" height="467"></div>
           <div class="body">
             <h3>BS Companion</h3>
             <p>A study app for IIT Madras BS students: lectures, syllabi, past papers, a term desk and grade tools in one place. Over 8,000 visits so far.</p>
             <div class="meta"><span>Web app</span><span>Search</span><span>Google sign-in</span></div>
+          </div>
+        </a>
+
+        <a class="proj p-nir" href="https://nirmaanify.vercel.app/">
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="pic"><img src="img/nirmaanify.jpg" alt="Nirmaanify home page" loading="lazy" width="1121" height="701"></div>
+          <div class="body">
+            <h3>Nirmaanify</h3>
+            <p>My engineering studio and training programme. Web, mobile, cloud and DevOps builds for clients, from the first commit to production, with a hands-on internship track for new engineers.</p>
+            <div class="meta"><span>Next.js</span><span>Cloud</span><span>DevOps</span><span>Training</span></div>
+          </div>
+        </a>
+
+        <a class="proj p-akh" href="https://www.mardanikhel.in/">
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="pic"><img src="img/akhada.jpg" alt="Ashtedu Akhada home page" loading="lazy" width="1121" height="701"></div>
+          <div class="body">
+            <h3>Ashtedu Akhada</h3>
+            <p>Website for the national governing body of Mardani Khel, a traditional Maharashtrian martial art recognised by the School Games Federation of India since 2014. History, governing board, affiliated states and events in one place.</p>
+            <div class="meta"><span>Next.js</span><span>Federation site</span><span>Events</span></div>
           </div>
         </a>
 
