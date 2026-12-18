@@ -451,10 +451,18 @@ footer a:hover{color:var(--ink)}
 
 <footer>
   <div class="wrap row">
-    <span>© 2026 Vivek Kumar</span>
+    <span>© 2026 Vivek Kumar<span id="vc" hidden style="margin-left:14px;opacity:.75"><b id="vcn" style="color:var(--ink);font-weight:600"></b> visits</span></span>
     <a class="logo" href="#top"><i>VK</i></a>
     <nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/vivek-k1">GitHub</a><a href="https://www.linkedin.com/in/vivek-kumar-0001vk/">LinkedIn</a><a href="Vivek_Kumar_Resume.pdf" target="_blank" rel="noopener">Résumé</a></nav>
   </div>
 </footer>
+<script>
+(function(){var BASE=20,el=document.getElementById('vc'),n=document.getElementById('vcn');
+function show(v){n.textContent=(BASE+v).toLocaleString('en-IN');el.hidden=false}
+var seen=false;try{seen=localStorage.getItem('vk_counted')==='1'}catch(e){}
+fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/vivek-k1-portfolio/visits')
+.then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&typeof d.value==='number'){show(d.value);if(!seen){try{localStorage.setItem('vk_counted','1')}catch(e){}}}}).catch(function(){});
+})();
+</script>
 </body>
 </html>
