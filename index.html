@@ -459,9 +459,8 @@ footer a:hover{color:var(--ink)}
 <script>
 (function(){var BASE=20,el=document.getElementById('vc'),n=document.getElementById('vcn');
 function show(v){n.textContent=(BASE+v).toLocaleString('en-IN');el.hidden=false}
-var seen=false;try{seen=localStorage.getItem('vk_counted')==='1'}catch(e){}
-fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/vivek-k1-portfolio/visits')
-.then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&typeof d.value==='number'){show(d.value);if(!seen){try{localStorage.setItem('vk_counted','1')}catch(e){}}}}).catch(function(){});
+fetch('https://abacus.jasoncameron.dev/'+'hit'+'/vivek-k1-portfolio/visits')
+.then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&typeof d.value==='number')show(d.value)}).catch(function(){});
 })();
 </script>
 </body>
