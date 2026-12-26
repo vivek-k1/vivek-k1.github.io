@@ -113,10 +113,9 @@ section{padding:clamp(72px,10vw,120px) 0 0}
 .proj .go{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:var(--violet);display:grid;place-items:center;box-shadow:0 8px 24px -6px var(--glow)}
 .proj .go svg{width:18px;height:18px}
 .proj .ribbon{position:absolute;top:14px;left:14px;font-size:.78rem;font-weight:800;padding:5px 12px;border-radius:999px;background:linear-gradient(135deg,#F5B731,#E0790B);color:#1A1205}
-.p-civic,.p-ml{grid-column:span 3}
-.p-comp{grid-column:span 2}
+.p-ml,.p-comp{grid-column:span 3}
 .p-cal{grid-column:span 3}
-.p-nir,.p-akh{grid-column:span 2}
+.p-civic,.p-nir,.p-akh{grid-column:span 2}
 .p-text{grid-column:span 2;background:linear-gradient(160deg,var(--card2),var(--card))}
 .p-text .body{padding:24px}
 @media (max-width:900px){.work{grid-template-columns:1fr 1fr}.p-civic,.p-ml,.p-comp,.p-cal,.p-nir,.p-akh,.p-text{grid-column:span 2}.p-civic .pic,.p-comp .pic{aspect-ratio:16/10}}
@@ -280,6 +279,17 @@ footer a:hover{color:var(--ink)}
       </div>
 
       <div class="work">
+        <a class="proj p-comp" href="https://iitmbs.co.in/">
+          <span class="ribbon">15,000+ visits</span>
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <div class="pic"><img src="img/iitmbs.jpg" alt="IITMBS home page" loading="lazy" width="1121" height="701"></div>
+          <div class="body">
+            <h3>IITMBS</h3>
+            <p>Everything for the IIT Madras BS degree, in one place: week-wise notes and lectures, an Ask AI doubt-solver, learning and exam modes for PYQ practice, and a draw/rough-sheet workspace on every question &mdash; plus grade and degree-plan calculators. Over 15,000 visits so far.</p>
+            <div class="meta"><span>Next.js</span><span>Supabase</span><span>Google sign-in</span><span>Cloudflare R2</span></div>
+          </div>
+        </a>
+
         <a class="proj p-ml" href="https://mentorlink-439954526722.asia-south1.run.app/">
           <span class="ribbon">Team lead</span>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
@@ -299,16 +309,6 @@ footer a:hover{color:var(--ink)}
             <h3>CivicSync V5</h3>
             <p>Legal intelligence for Indian law: adversarial courtroom trials, multi-persona policy deliberation and a rights checker. Every claim is pinned to a live Indian Kanoon record, and a jury node scores each side as the trial runs. Won the Anthropic Claude Builder Club Hackathon.</p>
             <div class="meta"><span>Claude API</span><span>Next.js</span><span>BM25</span><span>Indian Kanoon</span><span>TypeScript</span></div>
-          </div>
-        </a>
-
-        <a class="proj p-comp" href="https://iitmbs.co.in/">
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-          <div class="pic"><img src="img/iitmbs.jpg" alt="IITMBS home page" loading="lazy" width="1121" height="701"></div>
-          <div class="body">
-            <h3>IITMBS</h3>
-            <p>Everything for the IIT Madras BS degree in one place: 1,600+ past papers with step-by-step solutions for 21,900+ questions, week-wise PYQ practice, 4,900+ lectures by week, an AI doubt-solver, and grade and degree-plan calculators. Over 15,000 visits so far.</p>
-            <div class="meta"><span>Next.js</span><span>Supabase</span><span>Google sign-in</span><span>Cloudflare R2</span></div>
           </div>
         </a>
 
